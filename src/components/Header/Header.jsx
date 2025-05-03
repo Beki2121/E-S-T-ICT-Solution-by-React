@@ -1,5 +1,5 @@
 import React from "react";
-import { NavLink } from "react-router-dom"; // Import NavLink
+import { NavLink } from "react-router-dom";
 import {
   FaMapMarkerAlt,
   FaFacebook,
@@ -157,10 +157,11 @@ function Header() {
                     <ul className="nav navbar-nav mr-auto">
                       <li className="nav-item">
                         <NavLink
-                          exact
                           to="/"
-                          className="nav-link zoom"
-                          activeclassname="active"
+                          end
+                          className={({ isActive }) =>
+                            isActive ? "nav-link zoom active" : "nav-link zoom"
+                          }
                         >
                           Home
                         </NavLink>
@@ -168,8 +169,9 @@ function Header() {
                       <li className="nav-item">
                         <NavLink
                           to="/about"
-                          className="nav-link zoom"
-                          activeclassname="active"
+                          className={({ isActive }) =>
+                            isActive ? "nav-link zoom active" : "nav-link zoom"
+                          }
                         >
                           About Us
                         </NavLink>
@@ -183,47 +185,52 @@ function Header() {
                           Services
                         </a>
                         <ul className="dropdown-menu" role="menu">
-                          <li className="">
+                          <li>
                             <NavLink
                               to="/services/enterprise-network"
-                              className="zoom"
-                              activeclassname="active"
+                              className={({ isActive }) =>
+                                isActive ? "zoom active" : "zoom"
+                              }
                             >
                               Enterprise Network Solutions
                             </NavLink>
                           </li>
-                          <li className="">
+                          <li>
                             <NavLink
                               to="/services/ict-consultancy"
-                              className="zoom"
-                              activeclassname="active"
+                              className={({ isActive }) =>
+                                isActive ? "zoom active" : "zoom"
+                              }
                             >
                               ICT Consultancy Services
                             </NavLink>
                           </li>
-                          <li className="">
+                          <li>
                             <NavLink
                               to="/services/managed-ict"
-                              className="zoom"
-                              activeclassname="active"
+                              className={({ isActive }) =>
+                                isActive ? "zoom active" : "zoom"
+                              }
                             >
                               Managed ICT Services
                             </NavLink>
                           </li>
-                          <li className="">
+                          <li>
                             <NavLink
                               to="/services/data-center"
-                              className="zoom"
-                              activeclassname="active"
+                              className={({ isActive }) =>
+                                isActive ? "zoom active" : "zoom"
+                              }
                             >
                               Data Center Facility Solutions
                             </NavLink>
                           </li>
-                          <li className="">
+                          <li>
                             <NavLink
                               to="/services/training"
-                              className="zoom"
-                              activeclassname="active"
+                              className={({ isActive }) =>
+                                isActive ? "zoom active" : "zoom"
+                              }
                             >
                               Training and Capacity Building
                             </NavLink>
@@ -233,8 +240,9 @@ function Header() {
                       <li className="nav-item">
                         <NavLink
                           to="/projects"
-                          className="nav-link zoom"
-                          activeclassname="active"
+                          className={({ isActive }) =>
+                            isActive ? "nav-link zoom active" : "nav-link zoom"
+                          }
                         >
                           Projects
                         </NavLink>
@@ -242,8 +250,9 @@ function Header() {
                       <li className="nav-item">
                         <NavLink
                           to="/contact"
-                          className="nav-link zoom"
-                          activeclassname="active"
+                          className={({ isActive }) =>
+                            isActive ? "nav-link zoom active" : "nav-link zoom"
+                          }
                         >
                           Contact
                         </NavLink>

@@ -1,12 +1,37 @@
 import React from "react";
+import { Helmet } from "react-helmet";
 import training from "../../assets/Images/banner/trainingg.jpeg";
-import certified from "../../assets/Images/Detail-services/trainingAndCapacity one.jpeg";
+import certified from "../../assets/Images/Detail-services/trainingAndCapacityOne.jpeg";
 import customT from "../../assets/Images/Detail-services/customTraining.jpeg";
 import dctraining from "../../assets/Images/Detail-services/dataCenterTraining.jpeg";
 
 function TrainingAndCapacityBuilding() {
   return (
     <>
+      <Helmet>
+        <title>Our Services - E S T ICT SOLUTION PLC</title>
+        <meta
+          name="description"
+          content="Discover the range of ICT services offered by E S T ICT SOLUTION PLC, including consulting, networking, and managed solutions."
+        />
+        <meta
+          property="og:title"
+          content="Our Services - E S T ICT SOLUTION PLC"
+        />
+        <meta
+          property="og:description"
+          content="Discover the range of ICT services offered by E S T ICT SOLUTION PLC, including consulting, networking, and managed solutions."
+        />
+        <meta
+          property="og:image"
+          content="https://www.estictsolution.com/images/services.jpg"
+        />
+        <meta
+          property="og:url"
+          content="https://www.estictsolution.com/services"
+        />
+        <link rel="canonical" href="https://www.estictsolution.com/services" />
+      </Helmet>
       <div
         data-aos="fade-up"
         className="banner-area"

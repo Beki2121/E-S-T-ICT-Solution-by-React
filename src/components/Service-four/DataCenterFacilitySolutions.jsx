@@ -1,4 +1,5 @@
 import React from "react";
+import { Helmet } from "react-helmet";
 import datacenter from "../../assets/Images/banner/DataCenterPlaning.jpeg";
 import plan from "../../assets/Images/Detail-services/designAndPlane.png";
 import server from "../../assets/Images/Detail-services/storageAndServer.png";
@@ -8,6 +9,30 @@ import cooling from "../../assets/Images/Detail-services/powerAndCooling.png";
 function DataCenterFacilitySolutions() {
   return (
     <>
+      <Helmet>
+        <title>Our Services - E S T ICT SOLUTION PLC</title>
+        <meta
+          name="description"
+          content="Discover the range of ICT services offered by E S T ICT SOLUTION PLC, including consulting, networking, and managed solutions."
+        />
+        <meta
+          property="og:title"
+          content="Our Services - E S T ICT SOLUTION PLC"
+        />
+        <meta
+          property="og:description"
+          content="Discover the range of ICT services offered by E S T ICT SOLUTION PLC, including consulting, networking, and managed solutions."
+        />
+        <meta
+          property="og:image"
+          content="https://www.estictsolution.com/images/services.jpg"
+        />
+        <meta
+          property="og:url"
+          content="https://www.estictsolution.com/services"
+        />
+        <link rel="canonical" href="https://www.estictsolution.com/services" />
+      </Helmet>
       <div
         data-aos="fade-up"
         className="banner-area"

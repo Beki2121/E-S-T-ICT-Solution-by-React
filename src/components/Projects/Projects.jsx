@@ -1,14 +1,42 @@
 import React from "react";
+import { Helmet } from "react-helmet";
 import project from "../../assets/Images/banner/projects.jpeg";
 import osta from "../../assets/Images/Projects/OSTA.jpg";
-import insa from "../../assets/Images/Projects/INSA.jpg";
-import mau from "../../assets/Images/Projects/MAU-1.jpg";
 import bhu from "../../assets/Images/Projects/BHU.jpg";
-
+import mau from "../../assets/Images/Projects/MAU-1.jpg";
+import insa from "../../assets/Images/Projects/INSA.jpg";
+import gondar from "../../assets/Images/Projects/Gondar.jpg";
+import tfg from "../../assets/Images/Projects/TFG.jpg";
+import cbe from "../../assets/Images/Projects/CBE.jpg";
+import dku from "../../assets/Images/Projects/DKU.jpg";
 
 function Projects() {
   return (
     <>
+      <Helmet>
+        <title>Our Projects - E S T ICT SOLUTION PLC</title>
+        <meta
+          name="description"
+          content="Explore our successful ICT projects and solutions delivered across Ethiopia."
+        />
+        <meta
+          property="og:title"
+          content="Our Projects - E S T ICT SOLUTION PLC"
+        />
+        <meta
+          property="og:description"
+          content="Explore our successful ICT projects and solutions delivered across Ethiopia."
+        />
+        <meta
+          property="og:image"
+          content="https://www.estictsolution.com/images/projects.jpg"
+        />
+        <meta
+          property="og:url"
+          content="https://www.estictsolution.com/projects"
+        />
+        <link rel="canonical" href="https://www.estictsolution.com/projects" />
+      </Helmet>
       <div
         data-aos="fade-up"
         className="banner-area"
@@ -34,15 +62,10 @@ function Projects() {
                   </nav>
                 </div>
               </div>
-              {/* Col end */}
             </div>
-            {/* Row end */}
           </div>
-          {/* Container end */}
         </div>
-        {/* Banner text end */}
       </div>
-      {/* Banner area end */}
 
       <section
         id="main-container"
@@ -99,8 +122,43 @@ function Projects() {
                   />
                   INSA
                 </label>
+                <label htmlFor="gondar">
+                  <input
+                    type="radio"
+                    name="shuffle-filter"
+                    id="gondar"
+                    value="gondar"
+                  />
+                  GONDAR
+                </label>
+                <label htmlFor="tfg">
+                  <input
+                    type="radio"
+                    name="shuffle-filter"
+                    id="tfg"
+                    value="tfg"
+                  />
+                  TFG
+                </label>
+                <label htmlFor="cbe">
+                  <input
+                    type="radio"
+                    name="shuffle-filter"
+                    id="cbe"
+                    value="cbe"
+                  />
+                  CBE
+                </label>
+                <label htmlFor="dku">
+                  <input
+                    type="radio"
+                    name="shuffle-filter"
+                    id="dku"
+                    value="dku"
+                  />
+                  DKU
+                </label>
               </div>
-              {/* project filter end */}
 
               <div className="row shuffle-wrapper" data-aos="fade-up">
                 <div className="col-1 shuffle-sizer" data-aos="fade-up"></div>
@@ -126,18 +184,17 @@ function Projects() {
                       </div>
                     </div>
                     <div className="col-md-6">
-                      <h3 className="project-item-title">OSTA Headquarters</h3>
+                      <h4 className="project-item-title">
+                        For OSTA Headquarter
+                      </h4>
                       <p className="project-cat">OSTA</p>
                       <p>
-                        The OSTA Headquarters is a state-of-the-art facility
-                        designed to foster innovation and collaboration. It
-                        features modern architecture and cutting-edge technology
-                        to support its operations.
+                        Completed Smart Data Center for Oromia Science and
+                        Technology Authority Head Office.
                       </p>
                     </div>
                   </div>
                 </div>
-                {/* shuffle item 1 end */}
 
                 {/* BHU Project */}
                 <div
@@ -165,15 +222,12 @@ function Projects() {
                       </h3>
                       <p className="project-cat">BHU</p>
                       <p>
-                        Bule Hora University is a hub for academic excellence,
-                        providing students with a conducive environment for
-                        learning and research. The campus is equipped with
-                        advanced facilities to support its mission.
+                        Completed installation, configuration, testing, and
+                        commissioning of data centers project.
                       </p>
                     </div>
                   </div>
                 </div>
-                {/* shuffle item 2 end */}
 
                 {/* MAU Project */}
                 <div
@@ -187,7 +241,7 @@ function Projects() {
                           <img
                             className="img-fluid rounded"
                             src={mau}
-                            alt="Mekdela University"
+                            alt="Mekdela Amba University"
                           />
                           <span className="gallery-icon">
                             <i className="fa fa-plus"></i>
@@ -197,19 +251,16 @@ function Projects() {
                     </div>
                     <div className="col-md-6">
                       <h3 className="project-item-title">
-                        Mekdela Amba University
+                        Mekdela-Amba University
                       </h3>
                       <p className="project-cat">MAU</p>
                       <p>
-                        Mekdela University is a beacon of higher education,
-                        offering a wide range of programs and fostering
-                        innovation. Its infrastructure is designed to inspire
-                        creativity and collaboration.
+                        Ongoing project of Design and Implementation of a Smart
+                        Data Center and Local Area Network (LAN).
                       </p>
                     </div>
                   </div>
                 </div>
-                {/* shuffle item 3 end */}
 
                 {/* INSA Project */}
                 <div
@@ -235,22 +286,141 @@ function Projects() {
                       <h3 className="project-item-title">INSA Data Center</h3>
                       <p className="project-cat">INSA</p>
                       <p>
-                        The INSA Data Center is a cutting-edge facility that
-                        supports critical operations with robust infrastructure
-                        and advanced security measures. It is a cornerstone of
-                        technological innovation.
+                        We have Completed two data centers (Smart Data Center
+                        and PKI) with technology partners and installed network
+                        ports (Nodes) for a new building office.
                       </p>
                     </div>
                   </div>
                 </div>
-                {/* shuffle item 4 end */}
+
+                {/* GONDAR Project */}
+                <div
+                  className="col-lg-6 col-md-12 shuffle-item"
+                  data-groups='["gondar"]'
+                >
+                  <div className="row align-items-center mb-5">
+                    <div className="col-md-6">
+                      <div className="project-img-container shadow-lg rounded">
+                        <a className="gallery-popup" href={gondar}>
+                          <img
+                            className="img-fluid rounded"
+                            src={gondar}
+                            alt="Gondar University"
+                          />
+                          <span className="gallery-icon">
+                            <i className="fa fa-plus"></i>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div className="col-md-6">
+                      <h3 className="project-item-title">Gondar University</h3>
+                      <p className="project-cat">UoG</p>
+                      <p>Ongoing project of ICT consulting.</p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* TFG Project */}
+                <div
+                  className="col-lg-6 col-md-12 shuffle-item"
+                  data-groups='["tfg"]'
+                >
+                  <div className="row align-items-center mb-5">
+                    <div className="col-md-6">
+                      <div className="project-img-container shadow-lg rounded">
+                        <a className="gallery-popup" href={tfg}>
+                          <img
+                            className="img-fluid rounded"
+                            src={tfg}
+                            alt="TFG Headquarters"
+                          />
+                          <span className="gallery-icon">
+                            <i className="fa fa-plus"></i>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div className="col-md-6">
+                      <h3 className="project-item-title">
+                        TFG General Trading
+                      </h3>
+                      <p className="project-cat">TFG</p>
+                      <p>
+                        Deployed Diesel Generator (DG) for the new building with
+                        all power system connections.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* CBE Project */}
+                <div
+                  className="col-lg-6 col-md-12 shuffle-item"
+                  data-groups='["cbe"]'
+                >
+                  <div className="row align-items-center mb-5">
+                    <div className="col-md-6">
+                      <div className="project-img-container shadow-lg rounded">
+                        <a className="gallery-popup" href={cbe}>
+                          <img
+                            className="img-fluid rounded"
+                            src={cbe}
+                            alt="CBE Headquarters"
+                          />
+                          <span className="gallery-icon">
+                            <i className="fa fa-plus"></i>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div className="col-md-6">
+                      <h3 className="project-item-title">For CBE Branchs</h3>
+                      <p className="project-cat">CBE</p>
+                      <p>
+                        Ongoing project of security camera installation for over
+                        25 branches.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* DKU Project */}
+                <div
+                  className="col-lg-6 col-md-12 shuffle-item"
+                  data-groups='["dku"]'
+                >
+                  <div className="row align-items-center mb-5">
+                    <div className="col-md-6">
+                      <div className="project-img-container shadow-lg rounded">
+                        <a className="gallery-popup" href={dku}>
+                          <img
+                            className="img-fluid rounded"
+                            src={dku}
+                            alt="Debark University"
+                          />
+                          <span className="gallery-icon">
+                            <i className="fa fa-plus"></i>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                    <div className="col-md-6">
+                      <h3 className="project-item-title">Debark University</h3>
+                      <p className="project-cat">DKU</p>
+                      <p>
+                        Ongoing projects of Design and Implementation of Mini
+                        Data Center, Local Area (LAN), and Wireless Local Area
+                        Network (WLAN).
+                      </p>
+                    </div>
+                  </div>
+                </div>
               </div>
-              {/* shuffle end */}
             </div>
           </div>
-          {/* Content row end */}
         </div>
-        {/* Container end */}
       </section>
     </>
   );

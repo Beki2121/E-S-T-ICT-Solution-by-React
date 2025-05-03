@@ -1,13 +1,34 @@
-import React, { useEffect } from "react";
-// import AOS from "aos";
-// import "aos/dist/aos.css";
+import React from "react";
+import { Helmet } from "react-helmet";
 import about from "../../assets/Images/banner/about-usssss.jpeg";
 import mission from "../../assets/Images/Mission.jpg";
 import vision from "../../assets/Images/vision.png";
-
+import rahel from "../../assets/Images/OurTeams/Rahel.jpg";
+import addisu from "../../assets/Images/OurTeams/Addisu.jpg";
 function About() {
   return (
     <>
+      <Helmet>
+        <title>About Us - E S T ICT SOLUTION PLC</title>
+        <meta
+          name="description"
+          content="Learn more about E S T ICT SOLUTION PLC, our mission, and our expertise in ICT consulting and solutions in Ethiopia."
+        />
+        <meta property="og:title" content="About Us - E S T ICT SOLUTION PLC" />
+        <meta
+          property="og:description"
+          content="Learn more about E S T ICT SOLUTION PLC, our mission, and our expertise in ICT consulting and solutions in Ethiopia."
+        />
+        <meta
+          property="og:image"
+          content="https://www.estictsolution.com/images/about.jpg"
+        />
+        <meta
+          property="og:url"
+          content="https://www.estictsolution.com/about"
+        />
+        <link rel="canonical" href="https://www.estictsolution.com/about" />
+      </Helmet>
       <div
         data-aos="fade-up"
         className="banner-area"
@@ -57,27 +78,15 @@ function About() {
             <h1 className="column-title text-center zoom">Who We Are</h1>
             <div className="styled-description">
               <p>
-                Founded by <strong>Mr. Eyuel Tirsite</strong> with the mission
-                to transform the ICT landscape in Ethiopia,{" "}
-                <strong>E S T ICT SOLUTION PLC</strong> is a trusted partner for
-                businesses seeking high-performance and scalable network
-                solutions. We specialize in enterprise-level networking, data
-                center infrastructure, and managed ICT services. Our goal is to
-                deliver customized solutions that improve operational
-                efficiency, reduce downtime, and enhance security. With a
-                dedicated team of certified professionals and strategic
-                partnerships with global technology leaders, we consistently
-                deliver state-of-the-the-art services to meet the growing
-                demands of today's digital world.
-              </p>
-              <p>
-                Our expertise extends from small and medium enterprises to
-                large-scale corporate environments, ensuring that our clients
-                have reliable and cutting-edge infrastructure to support their
-                business operations. At
-                <strong>E S T ICT SOLUTION PLC</strong>, we blend innovation
-                with practical technology solutions to help businesses stay
-                ahead of the competition.
+                Founded by
+                <strong>Mr. Eyuel Tirsite, E S T ICT SOLUTION PLC</strong> is
+                driven by the mission to transform Ethiopia's ICT landscape. As
+                a trusted partner, we specialize in delivering high-performance
+                and scalable network solutions, enterprise-level networking,
+                data center infrastructure, and managed ICT services, all
+                tailored to improve operational efficiency, reduce downtime, and
+                enhance security for businesses ranging from SMEs to large
+                corporations.
               </p>
             </div>
           </div>
@@ -220,6 +229,34 @@ function About() {
         </div>
         {/* Container end */}
       </section>
+      <div className="team-section container" data-aos="fade-up">
+        <h1 className="team-title text-center">Our Team</h1>
+        <p className="team-description text-center">
+          Our team is composed of highly skilled professionals with extensive
+          experience in the ICT sector. We are committed to delivering
+          innovative solutions that meet the unique needs of our clients.
+        </p>
+        <div className="team-cards">
+          <div className="team-card">
+            <div className="team-card-content">
+              <img src={rahel} alt="Rahel" />
+              <div className="team-card-info">
+                <h3 className="team-card-name">RAHEL GETACHEW</h3>
+                <p className="team-card-position">Chief Marketing Officer</p>
+              </div>
+            </div>
+          </div>
+          <div className="team-card">
+            <div className="team-card-content">
+              <img src={addisu} alt="Addisu" />
+              <div className="team-card-info">
+                <h3 className="team-card-name">ADDISU FANTAHUN</h3>
+                <p className="team-card-position">Chief Technical Officer</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </>
   );
 }

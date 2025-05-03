@@ -1,14 +1,4 @@
-import React, { useEffect } from "react";
-// import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-// import {
-//   faFacebookF,
-//   faTwitter,
-//   faInstagram,
-//   faGithub,
-// } from "@fortawesome/free-brands-svg-icons";
-// import { faAngleDoubleUp } from "@fortawesome/free-solid-svg-icons";
-// import AOS from "aos";
-// import "aos/dist/aos.css";
+import React from "react";
 import logo from "../../assets/Images/logo.png";
 
 function Footer() {
