@@ -3523,10 +3523,7 @@ img.custom-rounded:hover {
   transform: translateY(-15px); /* Move upward slightly */
   box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); /* Add shadow on hover */
 }
-ul.navbar-nav > li.active > a {
-  color: #ffb600;
-  position: relative;
-}
+
 /* Testimonial
 ================================================== */
 .testimonial-area {
@@ -3784,9 +3781,9 @@ img.testimonial-thumb {
   font-weight: 700;
 }
 .nav-link.active {
-  font-weight: bold;
-  color: #ff0000; 
-  text-decoration: underline;
+  color: #ffb600 !important;
+
+
 }
 .testimonials-section {
   padding: 50px 0;
